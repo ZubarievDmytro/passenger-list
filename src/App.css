@@ -1,0 +1,30 @@
+.add-passenger-form {
+  display: flex;
+  align-items: end;
+}
+
+.add-passenger-form button {
+  height: 35px;
+  line-height: 35px;
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.add-passenger {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-passenger label {
+  font-size: 12px;
+}
+
+.add-passenger.error input {
+  border: 1px solid red;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
